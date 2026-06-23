@@ -20,7 +20,7 @@ It then writes the UX interpretations, key takeaways, and next steps, and produc
 1. Add this repo as a plugin marketplace:
 
    ```
-   /plugin marketplace add christina-sa/ux-weekly-metrics
+   /plugin marketplace add christinasaglg/ux-weekly-metrics
    ```
 
 2. Install the plugin:
@@ -29,7 +29,7 @@ It then writes the UX interpretations, key takeaways, and next steps, and produc
    /plugin install ux-weekly-metrics@ux-weekly-metrics
    ```
 
-> Replace `christina-sa/ux-weekly-metrics` with the actual `owner/repo` once it's pushed to GitHub. You can also install from a local clone with `/plugin marketplace add /path/to/ux-weekly-metrics`.
+> Replace `christinasaglg/ux-weekly-metrics` with the actual `owner/repo` if the repo location changes. You can also install from a local clone with `/plugin marketplace add /path/to/ux-weekly-metrics`.
 
 Once installed, just start a session and say **"weekly metrics time"** — the skill triggers automatically.
 
