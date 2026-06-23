@@ -1,0 +1,19 @@
+{
+  "name": "ux-weekly-metrics",
+  "version": "1.0.0",
+  "description": "Collects raw weekly metrics for the myGLG NM App UX report, calculates % changes, writes UX interpretations, and outputs a copy-paste-ready tab-separated row for the Excel tracker.",
+  "author": {
+    "name": "christina-sa",
+    "email": "christina.sa@glgroup.com"
+  },
+  "keywords": [
+    "ux",
+    "metrics",
+    "weekly-report",
+    "myglg",
+    "analytics"
+  ],
+  "skills": [
+    "./skills/ux-weekly-metrics"
+  ]
+}

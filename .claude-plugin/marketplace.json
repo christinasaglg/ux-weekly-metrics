@@ -1,0 +1,14 @@
+{
+  "name": "ux-weekly-metrics",
+  "owner": {
+    "name": "christina-sa",
+    "email": "christina.sa@glgroup.com"
+  },
+  "plugins": [
+    {
+      "name": "ux-weekly-metrics",
+      "source": "./",
+      "description": "Collects raw weekly metrics for the myGLG NM App UX report, calculates % changes, writes UX interpretations, and outputs a copy-paste-ready tab-separated row for the Excel tracker."
+    }
+  ]
+}

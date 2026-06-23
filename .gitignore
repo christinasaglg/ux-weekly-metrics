@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temp
+*.log
+*.tmp
+tmp/
+
+# Local data / metric exports (keep raw CSVs and screenshots out of the repo)
+*.csv
+*.xlsx
+data/
+exports/
+
+# Environment
+.env
+.env.local
